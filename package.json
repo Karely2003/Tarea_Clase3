@@ -1,0 +1,24 @@
+{
+  "name": "tarea_clase3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "start-sin-clase": "node index-sin-clase.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Karely2003/Tarea_Clase3.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Karely2003/Tarea_Clase3/issues"
+  },
+  "homepage": "https://github.com/Karely2003/Tarea_Clase3#readme",
+  "dependencies": {
+    "colors": "^1.4.0"
+  }
+}
